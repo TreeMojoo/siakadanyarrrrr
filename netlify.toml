@@ -1,0 +1,5 @@
+[build.environment]
+  # NEXT_PUBLIC_* values are inlined into the build output by Next.js by design.
+  # The Supabase URL and publishable key are public (access is enforced by RLS),
+  # so exclude them from secrets scanning. SUPABASE_SECRET_KEY is still scanned.
+  SECRETS_SCAN_OMIT_KEYS = "NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY"
