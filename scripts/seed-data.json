@@ -1,0 +1,596 @@
+{
+ "prodi": [
+  {
+   "id": "SIF",
+   "n": "Sistem Informasi"
+  },
+  {
+   "id": "TIF",
+   "n": "Teknik Informatika"
+  },
+  {
+   "id": "MNJ",
+   "n": "Manajemen"
+  },
+  {
+   "id": "AKT",
+   "n": "Akuntansi"
+  },
+  {
+   "id": "DKV",
+   "n": "Desain Komunikasi Visual"
+  }
+ ],
+ "dosen": [
+  {
+   "id": "0601018501",
+   "n": "Dr. Budi Santoso, M.Kom.",
+   "p": "SIF"
+  },
+  {
+   "id": "0615058802",
+   "n": "Rina Wulandari, M.T.",
+   "p": "TIF"
+  },
+  {
+   "id": "0620078203",
+   "n": "Agus Prasetyo, M.M.",
+   "p": "MNJ"
+  },
+  {
+   "id": "0610099004",
+   "n": "Sari Dewi Lestari, M.Ak.",
+   "p": "AKT"
+  },
+  {
+   "id": "0605068705",
+   "n": "Dimas Anggara, M.Ds.",
+   "p": "DKV"
+  },
+  {
+   "id": "0612118006",
+   "n": "Nur Hidayati, M.Kom.",
+   "p": "SIF"
+  }
+ ],
+ "mhs": [
+  {
+   "nim": "2023001",
+   "nama": "Andi Pratama",
+   "jk": "L",
+   "tgl": "2005-03-14",
+   "al": "Jl. Pandanaran No. 12, Semarang",
+   "ang": 2023,
+   "p": "SIF",
+   "w": "0601018501"
+  },
+  {
+   "nim": "2023002",
+   "nama": "Siti Aisyah",
+   "jk": "P",
+   "tgl": "2005-07-21",
+   "al": "Jl. Setiabudi No. 5, Semarang",
+   "ang": 2023,
+   "p": "SIF",
+   "w": "0601018501"
+  },
+  {
+   "nim": "2023003",
+   "nama": "Bagus Setiawan",
+   "jk": "L",
+   "tgl": "2004-11-02",
+   "al": "Jl. Tembalang Raya No. 8, Semarang",
+   "ang": 2023,
+   "p": "TIF",
+   "w": "0615058802"
+  },
+  {
+   "nim": "2023004",
+   "nama": "Citra Maharani",
+   "jk": "P",
+   "tgl": "2005-01-30",
+   "al": "Jl. Kaligawe No. 21, Semarang",
+   "ang": 2023,
+   "p": "MNJ",
+   "w": "0620078203"
+  },
+  {
+   "nim": "2023005",
+   "nama": "Dewi Anggraini",
+   "jk": "P",
+   "tgl": "2005-05-09",
+   "al": "Jl. Pemuda No. 3, Semarang",
+   "ang": 2023,
+   "p": "AKT",
+   "w": "0610099004"
+  },
+  {
+   "nim": "2024001",
+   "nama": "Eko Nugroho",
+   "jk": "L",
+   "tgl": "2006-02-17",
+   "al": "Jl. Gajah Mada No. 40, Semarang",
+   "ang": 2024,
+   "p": "SIF",
+   "w": "0612118006"
+  },
+  {
+   "nim": "2024002",
+   "nama": "Fitri Handayani",
+   "jk": "P",
+   "tgl": "2006-08-25",
+   "al": "Jl. Veteran No. 9, Semarang",
+   "ang": 2024,
+   "p": "TIF",
+   "w": "0615058802"
+  },
+  {
+   "nim": "2024003",
+   "nama": "Galih Permana",
+   "jk": "L",
+   "tgl": "2006-04-11",
+   "al": "Jl. Sultan Agung No. 17, Semarang",
+   "ang": 2024,
+   "p": "DKV",
+   "w": "0605068705"
+  },
+  {
+   "nim": "2024004",
+   "nama": "Hana Salsabila",
+   "jk": "P",
+   "tgl": "2006-10-06",
+   "al": "Jl. Majapahit No. 66, Semarang",
+   "ang": 2024,
+   "p": "MNJ",
+   "w": "0620078203"
+  },
+  {
+   "nim": "2024005",
+   "nama": "Irfan Maulana",
+   "jk": "L",
+   "tgl": "2006-12-19",
+   "al": "Jl. Siliwangi No. 31, Semarang",
+   "ang": 2024,
+   "p": "AKT",
+   "w": "0610099004"
+  }
+ ],
+ "mk": [
+  {
+   "k": "SIF101",
+   "n": "Pengantar Sistem Informasi",
+   "sks": 3,
+   "p": "SIF"
+  },
+  {
+   "k": "SIF102",
+   "n": "Basis Data",
+   "sks": 3,
+   "p": "SIF"
+  },
+  {
+   "k": "TIF101",
+   "n": "Algoritma dan Pemrograman",
+   "sks": 4,
+   "p": "TIF"
+  },
+  {
+   "k": "TIF102",
+   "n": "Struktur Data",
+   "sks": 3,
+   "p": "TIF"
+  },
+  {
+   "k": "MNJ101",
+   "n": "Pengantar Manajemen",
+   "sks": 3,
+   "p": "MNJ"
+  },
+  {
+   "k": "AKT101",
+   "n": "Akuntansi Dasar",
+   "sks": 3,
+   "p": "AKT"
+  },
+  {
+   "k": "DKV101",
+   "n": "Dasar Desain Grafis",
+   "sks": 3,
+   "p": "DKV"
+  },
+  {
+   "k": "SIF103",
+   "n": "Pemrograman Web",
+   "sks": 3,
+   "p": "SIF"
+  }
+ ],
+ "kelas": [
+  {
+   "id": "K001",
+   "mk": "SIF101",
+   "d": "0601018501",
+   "hari": "Senin",
+   "jam": "08:00",
+   "ruang": "R101",
+   "kuota": 40
+  },
+  {
+   "id": "K002",
+   "mk": "SIF102",
+   "d": "0612118006",
+   "hari": "Selasa",
+   "jam": "10:00",
+   "ruang": "Lab1",
+   "kuota": 30
+  },
+  {
+   "id": "K003",
+   "mk": "TIF101",
+   "d": "0615058802",
+   "hari": "Rabu",
+   "jam": "08:00",
+   "ruang": "Lab2",
+   "kuota": 30
+  },
+  {
+   "id": "K004",
+   "mk": "TIF102",
+   "d": "0615058802",
+   "hari": "Kamis",
+   "jam": "13:00",
+   "ruang": "R102",
+   "kuota": 35
+  },
+  {
+   "id": "K005",
+   "mk": "MNJ101",
+   "d": "0620078203",
+   "hari": "Senin",
+   "jam": "10:00",
+   "ruang": "R201",
+   "kuota": 40
+  },
+  {
+   "id": "K006",
+   "mk": "AKT101",
+   "d": "0610099004",
+   "hari": "Jumat",
+   "jam": "08:00",
+   "ruang": "R202",
+   "kuota": 40
+  },
+  {
+   "id": "K007",
+   "mk": "DKV101",
+   "d": "0605068705",
+   "hari": "Selasa",
+   "jam": "13:00",
+   "ruang": "StudioA",
+   "kuota": 25
+  },
+  {
+   "id": "K008",
+   "mk": "SIF103",
+   "d": "0601018501",
+   "hari": "Rabu",
+   "jam": "13:00",
+   "ruang": "Lab1",
+   "kuota": 30
+  }
+ ],
+ "krs": [
+  {
+   "id": "KRS001",
+   "nim": "2023001",
+   "kl": "K001",
+   "tgl": "2026-08-18",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS002",
+   "nim": "2023001",
+   "kl": "K002",
+   "tgl": "2026-08-19",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS003",
+   "nim": "2023001",
+   "kl": "K008",
+   "tgl": "2026-08-20",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS004",
+   "nim": "2023002",
+   "kl": "K001",
+   "tgl": "2026-08-21",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS005",
+   "nim": "2023002",
+   "kl": "K002",
+   "tgl": "2026-08-22",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS006",
+   "nim": "2023002",
+   "kl": "K008",
+   "tgl": "2026-08-23",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS007",
+   "nim": "2023003",
+   "kl": "K003",
+   "tgl": "2026-08-18",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS008",
+   "nim": "2023003",
+   "kl": "K004",
+   "tgl": "2026-08-19",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS009",
+   "nim": "2023004",
+   "kl": "K005",
+   "tgl": "2026-08-20",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS010",
+   "nim": "2023004",
+   "kl": "K001",
+   "tgl": "2026-08-21",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS011",
+   "nim": "2023005",
+   "kl": "K006",
+   "tgl": "2026-08-22",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS012",
+   "nim": "2023005",
+   "kl": "K005",
+   "tgl": "2026-08-23",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS013",
+   "nim": "2024001",
+   "kl": "K001",
+   "tgl": "2026-08-18",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS014",
+   "nim": "2024001",
+   "kl": "K002",
+   "tgl": "2026-08-19",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS015",
+   "nim": "2024002",
+   "kl": "K003",
+   "tgl": "2026-08-20",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS016",
+   "nim": "2024002",
+   "kl": "K004",
+   "tgl": "2026-08-21",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS017",
+   "nim": "2024003",
+   "kl": "K007",
+   "tgl": "2026-08-22",
+   "s": "Disetujui"
+  },
+  {
+   "id": "KRS018",
+   "nim": "2024004",
+   "kl": "K005",
+   "tgl": "2026-08-23",
+   "s": "Menunggu"
+  },
+  {
+   "id": "KRS019",
+   "nim": "2024005",
+   "kl": "K006",
+   "tgl": "2026-08-18",
+   "s": "Menunggu"
+  },
+  {
+   "id": "KRS020",
+   "nim": "2024005",
+   "kl": "K005",
+   "tgl": "2026-08-19",
+   "s": "Menunggu"
+  }
+ ],
+ "nilai": [
+  {
+   "id": "NIL001",
+   "krs": "KRS001",
+   "t": 85,
+   "u": 80,
+   "a": 88,
+   "f": 84.7,
+   "h": "A",
+   "b": 4
+  },
+  {
+   "id": "NIL002",
+   "krs": "KRS002",
+   "t": 90,
+   "u": 85,
+   "a": 92,
+   "f": 89.3,
+   "h": "A",
+   "b": 4
+  },
+  {
+   "id": "NIL003",
+   "krs": "KRS003",
+   "t": 78,
+   "u": 75,
+   "a": 80,
+   "f": 77.9,
+   "h": "B",
+   "b": 3
+  },
+  {
+   "id": "NIL004",
+   "krs": "KRS004",
+   "t": 88,
+   "u": 84,
+   "a": 90,
+   "f": 87.6,
+   "h": "A",
+   "b": 4
+  },
+  {
+   "id": "NIL005",
+   "krs": "KRS005",
+   "t": 80,
+   "u": 78,
+   "a": 82,
+   "f": 80.2,
+   "h": "A",
+   "b": 4
+  },
+  {
+   "id": "NIL006",
+   "krs": "KRS006",
+   "t": 70,
+   "u": 72,
+   "a": 68,
+   "f": 69.8,
+   "h": "C",
+   "b": 2
+  },
+  {
+   "id": "NIL007",
+   "krs": "KRS007",
+   "t": 92,
+   "u": 88,
+   "a": 95,
+   "f": 92,
+   "h": "A",
+   "b": 4
+  },
+  {
+   "id": "NIL008",
+   "krs": "KRS008",
+   "t": 75,
+   "u": 70,
+   "a": 72,
+   "f": 72.3,
+   "h": "B",
+   "b": 3
+  },
+  {
+   "id": "NIL009",
+   "krs": "KRS009",
+   "t": 82,
+   "u": 78,
+   "a": 80,
+   "f": 80,
+   "h": "A",
+   "b": 4
+  },
+  {
+   "id": "NIL010",
+   "krs": "KRS010",
+   "t": 65,
+   "u": 60,
+   "a": 70,
+   "f": 65.5,
+   "h": "C",
+   "b": 2
+  },
+  {
+   "id": "NIL011",
+   "krs": "KRS011",
+   "t": 85,
+   "u": 82,
+   "a": 86,
+   "f": 84.5,
+   "h": "A",
+   "b": 4
+  },
+  {
+   "id": "NIL012",
+   "krs": "KRS012",
+   "t": 72,
+   "u": 68,
+   "a": 75,
+   "f": 72,
+   "h": "B",
+   "b": 3
+  },
+  {
+   "id": "NIL013",
+   "krs": "KRS013",
+   "t": 60,
+   "u": 58,
+   "a": 62,
+   "f": 60.2,
+   "h": "C",
+   "b": 2
+  },
+  {
+   "id": "NIL014",
+   "krs": "KRS014",
+   "t": 55,
+   "u": 50,
+   "a": 58,
+   "f": 54.7,
+   "h": "D",
+   "b": 1
+  },
+  {
+   "id": "NIL015",
+   "krs": "KRS015",
+   "t": 80,
+   "u": 85,
+   "a": 78,
+   "f": 80.7,
+   "h": "A",
+   "b": 4
+  },
+  {
+   "id": "NIL016",
+   "krs": "KRS016",
+   "t": 68,
+   "u": 65,
+   "a": 60,
+   "f": 63.9,
+   "h": "C",
+   "b": 2
+  },
+  {
+   "id": "NIL017",
+   "krs": "KRS017",
+   "t": 90,
+   "u": 88,
+   "a": 92,
+   "f": 90.2,
+   "h": "A",
+   "b": 4
+  }
+ ]
+}
